@@ -1,0 +1,13 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  text-align: center;
+}
+
+canvas {
+  background: #e6e6e6;
+  border: 6px solid #222;
+  border-radius: 12px;
+  cursor: crosshair;
+}
+
